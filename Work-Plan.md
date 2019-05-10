@@ -15,7 +15,7 @@
 3. You will not be able to merge you own stuff. 
 
 # Meaty Problems warrant Meaty Solutions  
-* Each team member will work on each category of work
+* Each team member will work on each category of work.
   Categories are as follows: 
     1. Design 
        * HTML Templating 
